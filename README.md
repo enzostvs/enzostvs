@@ -1,9 +1,11 @@
+<p>
 <a href="https://en-zo.dev">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
     <img src="./assets/banner-light.png" alt="Playable Frontend Engineer. I'm Enzo Esteves. I build interfaces for AI tools at Hugging Face, and I like them fun to press." width="100%">
   </picture>
 </a>
+</p>
 
 I care about the parts of an interface nobody mentions: the spacing, the timing of a transition, the state you only see when something goes wrong. When they are right, the product just feels obvious.
 
