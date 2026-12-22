@@ -1,81 +1,44 @@
-![banner](https://i.imgur.com/hZcXtpQ.jpg)
+<a href="https://en-zo.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
+    <img src="./assets/banner-light.png" alt="Playable Frontend Engineer. I'm Enzo Esteves. I build interfaces for AI tools at Hugging Face, and I like them fun to press." width="100%">
+  </picture>
+</a>
 
+I care about the parts of an interface nobody mentions: the spacing, the timing of a transition, the state you only see when something goes wrong. When they are right, the product just feels obvious.
 
-# Welcome to My GitHub Profile! 🚀✨
+I grew up in Bordeaux and live in Montreal. I've been at [Hugging Face](https://huggingface.co) since 2023, and before that I shipped products at [MEE6](https://mee6.xyz), [PrestaShop](https://prestashop.com) and [Uptoo](https://uptoo.fr).
 
-## About Me 🌟
+**[Portfolio](https://en-zo.dev)** · **[Hugging Face](https://huggingface.co/enzostvs)** · **[LinkedIn](https://www.linkedin.com/in/enzostvs/)** · **[X](https://x.com/enzostvs)** · **[Discord](https://discordapp.com/users/452475691410128906)**
 
-Hi there! 👋 I'm **Enzo**, a passionate JavaScript developer living in Canada 🇨🇦 and conquering the world from my desk! 🌍
+## Made after hours
 
-When I'm not coding, you can find me:
-- Getting inked (tattoo enthusiast here! 🎨)
-- Hunting for the latest sneakers (just don't ask me to choose between my kicks and my laptop! 🐟)
-- Daydreaming about owning a dragon ball scanner (seriously, where is Goku when I need him? 🤯)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://deepsite.hf.co"><img src="./assets/deepsite.png" alt="DeepSite" width="100%"></a>
+      <h3><a href="https://deepsite.hf.co">DeepSite</a></h3>
+      <p>Describe a website in a sentence and watch it get built. An AI site builder, hosted on Hugging Face.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://discotools.xyz"><img src="./assets/discotools.png" alt="Discotools" width="100%"></a>
+      <h3><a href="https://discotools.xyz">Discotools</a></h3>
+      <p>A kit of small, sharp tools for people who live on Discord.</p>
+    </td>
+  </tr>
+</table>
 
-## Tech Skills: The Good Stuff! 💻✨
+## What I reach for
 
-I'm a full-stack developer with a serious case of JavaScript fever! 🔥
+`TypeScript` `React` `Next.js` `Svelte` `Node.js` `Nest.js` `Tailwind CSS` `Figma`
 
-**Frontend:**  
-React, Vue.js, Vanilla JS, and all the modern tools that make the web sing and dance! 🎶
+And across my public repositories here:
 
-**Backend:**  
-Node.js, NestJS – I’m your go-to for building scalable, robust APIs that make your app rocket! 🚀
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=enzostvs&layout=compact&hide_border=true&hide_title=true&bg_color=00000000&text_color=e8edec">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=enzostvs&layout=compact&hide_border=true&hide_title=true&bg_color=00000000&text_color=15191b" alt="Most used languages in my public repositories">
+</picture>
 
-**Design:**  
-Tailwind CSS is my secret weapon – clean, efficient, and ready to slay any design challenge! 🌟
+## Away from the keyboard
 
-_(and of course a bit of magic through Figma first 🪄)_
-
----
-
-## My Projects: The Lab Where Magic Happens! 🔧✨
-
-In my spare time, I’m either:
-- Looking for dragon balls (still TBD when I’ll find the 7th one 🐉)
-- Building cool stuff that makes the internet a better place
-
-Here are some of my favorite creations:  
-*Stay tuned – I'm adding more soon!*
-
-### 🐳 DeepSite
-<img src="https://enzostvs-deepsite.hf.space/banner.png" alt="DeepSite" data-canonical-src="https://enzostvs-deepsite.hf.space/banner.png" width="300" />
-Revolutionizing Web Development with AI-Powered Vibecoding
-
-Imagine bringing your web ideas to life in seconds, without writing a single line of code. DeepSite makes it possible! This vibecoding app leverages the power of DeepSeek models and Hugging Face Inference providers to transform your prompts into fully-functional web site.
-
-[Link](https://hf.co/spaces/enzostvs/deepsite)
-
-### 🖌️ DiscoTools
-<img src="https://i.imgur.com/jKfO9L2.png" alt="Discotools" data-canonical-src="https://i.imgur.com/jKfO9L2.png" width="300" />
-
-[Link](https://hf.co/spaces/enzostvs/deepsite)
-
-## Fun Facts About Me! 🎉
-
-- I once built a calculator using React that can solve world hunger (well, maybe not, but it’s still cool! 🧮)
-- My spirit animal is a Pokémon – and no, it’s not Pikachu (spoiler: it’s Squirtle! 🐢)
-
----
-
-## Want to Connect? 🤝
-
-Feel free to:
-- 👋 Say Hi! on [LinkedIn](https://www.linkedin.com/in/enzostvs/)
-- 💬 Chat on [Discord](https://discordapp.com/users/452475691410128906)
-- 🚀 See more on my [Portfolio](https://en-zo.dev)
-
----
-
-## Final Thought: 🧙♂️
-
-("`Code doesn't lie, but humans can. So here's to writing code that speaks for itself! 💪`")
-
-Looking forward to meeting you and perhaps sharing some dragon ball hunting tips! 🦁
-
----
-
-### _tagged: #javascript #webdev #canada #nodedev #tailwindcss #sneakers #tattoo #codinglife_
-
-## GitHub stats
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+Dad first. Then tattoos, sneakers, and a long-running search for the seventh Dragon Ball. My spirit animal is Squirtle, not Pikachu.
